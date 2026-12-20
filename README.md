@@ -1,6 +1,6 @@
 # k-geometry-voronoi
 
-K1825 · 最近点区域 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1825 · 最近点区域 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二维最近点区域 (Voronoi) 离散平面划分，按欧氏距离平方将网格单元归属至最近站点，拒绝重复站点或非法网格。
 
@@ -11,7 +11,7 @@ K1825 · 最近点区域 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_voronoi;`：
 
 ```sh
-k add kense-labs/k-geometry-voronoi --version "^0.1.0"
+k add kense-labs/k-geometry-voronoi --version "^0.1.1"
 k lock
 k audit
 ```
