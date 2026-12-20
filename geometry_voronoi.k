@@ -1,7 +1,7 @@
 namespace geometry_voronoi;
 
 import std;
-import .internal.core;
+import .internal.geometry_voronoi_core;
 
 struct VoronoiSummary {
     ok:          bool = false,
@@ -33,9 +33,9 @@ fn partition_plane(sx: const i64[:], sy: const i64[:], n: i64, grid_w: i64, grid
     for y in 0..grid_h {
         for x in 0..grid_w {
             var best: i64 = 0;
-            var best_d = core::dist2(x, y, sx[0], sy[0]);
+            var best_d = geometry_voronoi_core::dist2(x, y, sx[0], sy[0]);
             for k in 1..n {
-                let d = core::dist2(x, y, sx[k], sy[k]);
+                let d = geometry_voronoi_core::dist2(x, y, sx[k], sy[k]);
                 if d < best_d { best_d = d; best = k; }
             }
             if best == 0 { c0 += 1; } else if best == 1 { c1 += 1; }

@@ -1,4 +1,4 @@
-namespace core;
+namespace geometry_voronoi_core;
 
 import std;
 
