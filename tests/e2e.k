@@ -12,5 +12,10 @@ fn main() {
     let bad = geometry_voronoi::partition_plane(dup_x[..], dup_y[..], 2, 4, 4);
     assert(!bad.ok && bad.rc == 2);
     assert(geometry_voronoi::voronoi_diagnostic(bad.rc) == "duplicate_voronoi_sites");
+
+    let b1 = geometry_voronoi::partition_plane(sx[..], sy[..], 1, 4, 2);
+    assert(!b1.ok && b1.rc == 1);
+    assert(geometry_voronoi::voronoi_diagnostic(0) == "ok");
+    assert(geometry_voronoi::voronoi_diagnostic(1) == "invalid_site_count_or_grid");
     print("E2E OK");
 }
