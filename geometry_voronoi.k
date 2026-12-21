@@ -11,13 +11,13 @@ struct VoronoiSummary {
     site1_cells: i64  = 0,
 }
 
-fn voronoi_diagnostic(rc: i64) -> const u8[:] {
+inline fn voronoi_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_site_count_or_grid"; }
     return "duplicate_voronoi_sites";
 }
 
-fn partition_plane(sx: const i64[:], sy: const i64[:], n: i64, grid_w: i64, grid_h: i64) -> VoronoiSummary {
+inline fn partition_plane(sx: const i64[:], sy: const i64[:], n: i64, grid_w: i64, grid_h: i64) -> VoronoiSummary {
     if n < 2 || n > 8 || n > sx.len || n > sy.len || grid_w <= 0 || grid_h <= 0 || grid_w > 16 || grid_h > 16 {
         return VoronoiSummary { ok: false, rc: 1, .. };
     }
